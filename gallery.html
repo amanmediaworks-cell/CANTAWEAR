@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Bespoke Gallery – CANTAWEAR Premier Ethnic Wear</title>
+  <meta name="description" content="View the luxury designs catalog of CANTAWEAR. High-definition pictures of Sherwanis, suits, lehengas, and contemporary Indo-Western collections.">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="styles.css?v=1.9">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo-container">
+        <img src="assets/logo.png?v=1.9" alt="CANTAWEAR Logo" >
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="collection.html" class="nav-link">Collection</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Actions Box -->
+      <div class="header-actions">
+        <button class="search-toggle-btn" id="searchToggle" aria-label="Toggle Search">
+          <i class="fas fa-search" style="font-size: 1.15rem;"></i>
+        </button>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expanding Search Bar Dropdown -->
+    <div class="search-bar-dropdown" id="searchDropdown">
+      <form action="collection.html" method="GET">
+        <input type="text" name="search" class="search-input-field" placeholder="Search for Sherwanis, Suits, Indo-Western, Kurta..." id="headerSearchInput">
+        <button type="submit" class="search-submit-btn">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Banner / Header Spacer -->
+  <section class="gallery" style="padding-top: 140px; padding-bottom: 20px;">
+    <div class="container">
+      <h1 class="section-title">Bespoke <span class="gold-text">Gallery</span></h1>
+      <p class="section-subtitle">A Visual Journey Through Luxury</p>
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 12h3v8h6v-6h2v6h6v-8h3L12 2z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Grid Section -->
+  <section class="gallery" style="padding-top: 10px; padding-bottom: 100px;">
+    <div class="container">
+      <div class="gallery-grid">
+        <!-- 1 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/sherwani.png" alt="Royal Groom Sherwani Display">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Wedding Sherwani</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/suit.png" alt="Monarch Midnight Suit Display">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Luxury Formal Suits</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/indowestern.png" alt="Asymmetric Indo-Western Design">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Indo-Western Cut</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/kurta.png" alt="Majesty Saffron Silk Kurta">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Ethnic Kurta Pajama</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/ladies.png" alt="Shahi Lehenga Choli Collection">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Ladies Ethnic Lehenga</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="gallery-item scroll-animate">
+          <img src="assets/images/designer.png" alt="Velvet Bandhgala Jacket">
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-content">
+              <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+              <h3 class="gallery-item-title">Designer Bandhgala</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Gallery Viewer Container -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-nav-btn lightbox-nav-prev" id="lightboxPrev" aria-label="Previous Image">&larr;</button>
+    <button class="lightbox-nav-btn lightbox-nav-next" id="lightboxNext" aria-label="Next Image">&rarr;</button>
+    <div class="lightbox-content-wrapper">
+      <img src="" alt="Active Lightbox Media" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-caption" id="lightboxCaption">CANTAWEAR Collection</div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Logo and About -->
+        <div class="footer-logo-desc">
+          <img src="assets/logo.png?v=1.9" alt="CANTAWEAR Logo" class="footer-logo" style="height: 56px; border-radius: 4px; object-fit: contain;">
+          <p class="footer-desc">
+            Redefining ethnic and formal fashion with bespoke tailoring, finest materials, and traditional craftsmanship. Elegant designs made for weddings, festivals, and key milestones.
+          </p>
+        </div>
+
+        <!-- Sitemap -->
+        <div class="footer-links-col">
+          <h4>Explore</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Atelier</a></li>
+            <li><a href="collection.html">Premium Collection</a></li>
+            <li><a href="gallery.html">Bespoke Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Collections shortlink -->
+        <div class="footer-links-col">
+          <h4>Collections</h4>
+          <ul class="footer-links-list">
+            <li><a href="collection.html?category=sherwani">Sherwanis</a></li>
+            <li><a href="collection.html?category=suits">Formal Suits</a></li>
+            <li><a href="collection.html?category=indowestern">Indo-Western</a></li>
+            <li><a href="collection.html?category=kurta">Kurta Pajamas</a></li>
+            <li><a href="collection.html?category=ladies">Ladies Ethnic Wear</a></li>
+          </ul>
+        </div>
+
+        <!-- Social links -->
+        <div class="footer-links-col">
+          <h4>Connect</h4>
+          <p class="footer-desc" style="font-size: 0.85rem;">Follow our visual diaries for latest collections, customer stories, and brand announcements.</p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" class="footer-social-btn" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="footer-social-btn" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://wa.me/919654445871" target="_blank" class="footer-social-btn" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright and legality -->
+      <div class="footer-bottom">
+        <span class="footer-copyright">&copy; 2026 CANTAWEAR. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="about.html">Terms of Service</a>
+          <a href="about.html">Privacy Policy</a>
+          <a href="contact.html">Contact Atelier</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=1.9"></script>
+</body>
+</html>
+
+
+
+
+
+
